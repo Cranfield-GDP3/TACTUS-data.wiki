@@ -10,12 +10,15 @@ If not, run : `python setup.py`
 
 To augment the data you must have the data folder properly setup. This means that the processed folder was generated :
 processed
-|
-|- - - vid_name
-|         |
-|         | - - - Xfps
-|         |        |
-|         |        | - - - yolov7.json
+```
+. (processed)
+│
+├── vid_name
+│   ├── Xfps
+│   │    └── yolov7.json
+│   └── ...
+└── ...
+```
 
 ## Step 3: import the library 
 To run the function you need to import the following :
@@ -33,7 +36,7 @@ grid.init_test(grid)`
 
 You can now run the function using appropriate parameter
 
-augment_all_vid(input_folder_path,grid,fps)
+`augment_all_vid(input_folder_path,grid,fps)`
 
 
 
