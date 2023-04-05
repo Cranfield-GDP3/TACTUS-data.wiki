@@ -1,3 +1,19 @@
+# Vocabulary
+
+- video
+  - video file or video path
+  - json file or json path that contains a key `frames`
+- frame
+  - image file or image path
+  - list of skeletons
+- skeletons
+  - list of skeletons
+- skeleton
+  - dict that contains `keypoints` but can also contains `box`, `score`, `id_*****`
+- keypoints
+  - keypoints from a skeleton as a set of (x, y) coordinates. They can contain head keypoints or neck keypoints.
+  - keypoints from a skeleton as a set of (x, y, confidence) coordinates. They can contain head keypoints or neck keypoints.
+
 # Installation
 
 ## Hardware accelerated Torch
